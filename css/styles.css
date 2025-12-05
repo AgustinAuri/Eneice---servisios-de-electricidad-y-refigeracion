@@ -1,0 +1,58 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.carousel-full-75vh {
+  width: 100vw;
+  height: 75vh;
+  min-height: 300px;
+}
+.carousel-full-75vh .carousel-item,
+.carousel-full-75vh .carousel-item img {
+  height: 75vh;
+  object-fit: cover;
+}
+
+.carousel-full-75vh .carousel-item img {
+  width: 100%;
+}
+
+/* color navbar electricidad*/
+
+.navbar-naranja {
+  background-color: rgb(255, 72, 0) !important;
+}
+
+.navbar-naranja .navbar-nav .nav-link,
+.navbar-naranja .navbar-brand,
+.navbar-naranja .navbar-nav .nav-link.active,
+.navbar-naranja .navbar-nav .nav-link.show,
+.navbar-naranja .navbar-nav .dropdown-menu .dropdown-item {
+  color: #111 !important;
+}
+
+.navbar-naranja .navbar-nav .nav-link:hover,
+.navbar-naranja .navbar-brand:hover,
+.navbar-naranja .navbar-nav .dropdown-menu .dropdown-item:hover {
+  color: #333 !important;
+}
+
+
+/* Fondo gris oscuro solo para Electricidad.html */
+body.electricidad-bg {
+  background-color: #07192c;
+  background-image: url('/recursos/Fondo1.png'); /* Cambia la ruta por la de tu imagen */
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+}
+
+.fondo-card {
+  background-color: rgb(182, 182, 182);
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
